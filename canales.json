@@ -1,0 +1,31 @@
+{
+  "servidores": [
+    {
+      "nombre": "Servidor Público Alternativo",
+      "tipo": "m3u",
+      "url": "https://ejemplo.com/lista_publica.m3u"
+    }
+  ],
+  "canales_directos": {
+    "live": [
+      {
+        "name": "Canal de Prueba 1",
+        "img": "https://images.unsplash.com/photo-1594909122845-11baa439b7bf?w=150",
+        "url": "https://demo.unified-streaming.com/kaltura/the-daily-show/playlist.m3u8"
+      },
+      {
+        "name": "Canal de Prueba 2 (HD)",
+        "img": "",
+        "url": "https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8"
+      }
+    ],
+    "peliculas": [
+      {
+        "name": "Película de Ejemplo",
+        "img": "https://images.unsplash.com/photo-1594909122845-11baa439b7bf?w=150",
+        "url": "https://streaming.disk.yandex.net/hls/U2FsdGVkX18EE4n_aZYXbY9UvIXc62ebOggeBWgDxEySZpQGrKh5RbfSO1Pjir4WYzvgl0CSIeSRVJhjRFpUvz8XEwwBv3BE9dKkea66HW_SyaP6q6N-1CVyUlphiw_iHB9a5K7rp46TBaZsEl_rX5HkK8TyS-SnPqcFamABYFCkpfiMW86A5_GMFBJ56g8sr_YFs7bR_Q6KoWwhrMcnSGFVJfI6DLaYrAm68d5NhffOec10v-eJ-9H3iO4As2UpefSg2QavyOjzTe-I1HLUnw8s8xJs_J4VcevDvJULJxC7ZErJk1qdsuEnDVbSYSmAzIt1g5Z7pMI5uKI8ZCDgJufj3RwJ1jBCai8pMw-vQps/654f81d96e5b8/493c0f1de3feea36e69a6272c0a32aee59076bb7d2331d2f6051b94dd598fecb/1080p/playlist.m3u8"
+      }
+    ],
+    "series": []
+  }
+}
